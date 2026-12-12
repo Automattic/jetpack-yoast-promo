@@ -13,7 +13,8 @@
 		'wp-hooks',
 		'wp-i18n',
 		'wp-plugins',
+		'wp-primitives',
 		'wp-url'
 	),
-	'version' => '7495c2aca212755a9613'
+	'version' => '28313566cdb9c3d005ad'
 );
